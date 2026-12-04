@@ -1,4 +1,4 @@
-{% set version = "1.2.0" %}
+{% set version = "1.2.2" %}
 {% set posix = 'm2-' if win else '' %}
 
 package:
@@ -9,7 +9,7 @@ source:
   url:
     - {{ cran_mirror }}/src/contrib/nlsic_{{ version }}.tar.gz
     - {{ cran_mirror }}/src/contrib/Archive/nlsic/nlsic_{{ version }}.tar.gz
-  sha256: d88ab35fb771f7f0959d0500cbbc7b106fb93e26c44cb34898878b3aced1b809
+  sha256: 099f226fa8635fc19af2941be3db2c02e402bdf762f6c53967b6053a31e518ec
 
 build:
   number: 0
