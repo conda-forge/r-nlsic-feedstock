@@ -3,7 +3,7 @@
 
 package:
   name: r-nlsic
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 099f226fa8635fc19af2941be3db2c02e402bdf762f6c53967b6053a31e518ec
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
